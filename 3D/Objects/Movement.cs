@@ -1,7 +1,7 @@
 using UnityEngine;
 using UnityEngine.InputSystem;
 
-public class Movement3D : MonoBehaviour
+public class Movement : MonoBehaviour
 {
     [SerializeField] private float speed = 5f;
 
