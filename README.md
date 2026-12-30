@@ -8,18 +8,18 @@ that uses C# scripting to build games and simulations for desktop, mobile, conso
 ## Some games Made with Unity: 
 
 - Call of Duty: Mobile **(Mobile)** <ins>Shooter</ins>
-- Genshin Impact **(Cross-platform)**
-- Among Us **(Cross-platform)**
-- Powerwash Simulator **(Cross-platform)**
-- Subnautica **(Cross-platform)**
-- Iron Lung (Cross-platform)
-- Bus Simulator Indonesia (Mobile)
-- Fall Guys (Cross-platform)
-- Subway Surfers (Mobile)
-- Pokémon GO (Mobile)
-- Nun Massacre (Cross-platform)
-- The Convenience Store (Switch, PC)
-- Night of the Consumers (PC)
-- Hollow Knight (Cross-platform)
-- Granny (PC, Mobile)
-- No Players Online (PC)
+- Genshin Impact **(Cross-platform)** <ins>RPG</ins>
+- Among Us **(Cross-platform)** <ins>Social deduction</ins>
+- Powerwash Simulator **(Cross-platform)** <ins>Simulation</ins>
+- Subnautica **(Cross-platform)** <ins>Survival</ins>
+- Iron Lung **(Cross-platform)** <ins>Horror</ins>
+- Bus Simulator Indonesia **(Mobile)** <ins>Simulation</ins>
+- Fall Guys **(Cross-platform)** <ins>Platformer</ins>
+- Subway Surfers **(Mobile)** <ins>Endless Runner</ins>
+- Pokémon GO **(Mobile)** <ins>Augmented Reality</ins>
+- Nun Massacre **(Cross-platform)** <ins>Horror</ins>
+- The Convenience Store (**Switch, PC)** <ins>Horror</ins>
+- Night of the Consumers **(PC)** <ins>Survival</ins>
+- Hollow Knight **(Cross-platform)** <ins>Metroidvania</ins>
+- Granny **(PC, Mobile)** <ins>Horror</ins>
+- No Players Online **(PC)** <ins>Horror</ins>
