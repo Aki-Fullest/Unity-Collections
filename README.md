@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1b1b1f,50:2d2d35,100:ffffff&height=200&section=header&text=Unity-Collections&fontSize=54&fontColor=ffffff&fontAlignY=38&desc=descSize=18&descAlignY=60" alt="Unity-Collections banner"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1b1b1f,50:2d2d35,100:ffffff&height=200&section=header&text=Unity-Collections&fontSize=54&fontColor=ffffff&fontAlignY=38&desc=&descAlignY=60" alt="Unity-Collections banner"/>
 
 <br/>
 
