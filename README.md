@@ -7,11 +7,11 @@ that uses C# scripting to build games and simulations for desktop, mobile, conso
 
 ## Some games Made with Unity: 
 
-- Call of Duty: Mobile (Mobile)
-- Genshin Impact (Cross-platform)
-- Among Us (Cross-platform)
-- Powerwash Simulator (Cross-platform)
-- Subnautica (Cross-platform)
+- Call of Duty: Mobile **(Mobile)** <ins>Shooter</ins>
+- Genshin Impact **(Cross-platform)**
+- Among Us **(Cross-platform)**
+- Powerwash Simulator **(Cross-platform)**
+- Subnautica **(Cross-platform)**
 - Iron Lung (Cross-platform)
 - Bus Simulator Indonesia (Mobile)
 - Fall Guys (Cross-platform)
