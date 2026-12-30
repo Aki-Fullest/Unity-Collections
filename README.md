@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1b1b1f,50:2d2d35,100:ffffff&height=200&section=header&text=Unity-Collections&fontSize=54&fontColor=ffffff&fontAlignY=38&desc=Scripts%20%C2%B7%20Prototypes%20%C2%B7%20Experiments&descSize=18&descAlignY=60" alt="Unity-Collections banner" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1b1b1f,50:2d2d35,100:ffffff&height=200&section=header&text=Unity-Collections&fontSize=54&fontColor=ffffff&fontAlignY=38&desc=%20%C2%B7%%20%C2%B7%&descSize=18&descAlignY=60" alt="Unity-Collections banner"/>
 
 <a href="https://git.io/typing-svg">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1200&color=FFFFFF&center=true&vCenter=true&width=520&lines=.;/>
