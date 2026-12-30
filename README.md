@@ -9,9 +9,6 @@
 <br/>
 
 ![Unity](https://img.shields.io/badge/Unity-black?style=for-the-badge&logo=unity&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white)
-![2D & 3D](https://img.shields.io/badge/2D%20%26%203D-supported-4c8bf5?style=for-the-badge)
-![Status](https://img.shields.io/badge/collection-growing-2ea44f?style=for-the-badge)
 
 </div>
 
@@ -22,14 +19,6 @@
 **Unity-Collections** is a small collection of Unity C# scripts and other related prototypes.
 
 > **Unity** is a cross-platform `2D` and `3D` game engine and `real-time` development platform from Unity Technologies. It uses C# scripting to build games and simulations for desktop, mobile, console, and XR hardware.
-
----
-
-## 🧪 Scripts & Prototypes
-
-| Name | Type | Description |
-|---|---|---|
-| *Coming soon* | - | New scripts and prototypes will be listed here. |
 
 ---
 
